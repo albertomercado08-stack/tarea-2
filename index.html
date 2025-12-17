@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad: Perfil de Tesis</title>
+    <!-- Importamos FontAwesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #0061ff 0%, #60efff 100%);
+            --accent-color: #0056b3;
+            --bg-color: #f0f2f5;
+            --card-bg: #ffffff;
+            --text-main: #333;
+            --text-secondary: #555;
+            --highlight-bg: #e3f2fd;
+            --highlight-border: #2196f3;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .activity-card {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 800px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        /* Encabezado con color */
+        .card-header {
+            background: var(--primary-gradient);
+            padding: 30px 40px;
+            color: white;
+            position: relative;
+        }
+
+        .card-header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .card-header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+
+        /* Contenido principal */
+        .card-body {
+            padding: 40px;
+        }
+
+        p {
+            line-height: 1.7;
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+            text-align: justify;
+        }
+
+        .instruction-highlight {
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        /* Lista estilizada con iconos */
+        .steps-container {
+            background-color: #fafafa;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        .steps-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .styled-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .styled-list li {
+            background: white;
+            padding: 12px 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+            border: 1px solid #eee;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: transform 0.2s ease;
+        }
+
+        .styled-list li:hover {
+            transform: translateX(5px);
+            border-color: var(--accent-color);
+        }
+
+        .styled-list i {
+            color: var(--accent-color);
+            font-size: 1.1rem;
+            width: 25px;
+            text-align: center;
+        }
+
+        /* Cajas de notas y alertas */
+        .info-box {
+            background-color: var(--highlight-bg);
+            border-left: 4px solid var(--highlight-border);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+        }
+
+        .info-box i {
+            font-size: 1.5rem;
+            color: var(--highlight-border);
+            margin-top: 3px;
+        }
+
+        .alert-box {
+            background-color: #fff8e1; /* Amber 50 */
+            border-left: 4px solid #ffc107; /* Amber 500 */
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+        }
+
+        .alert-box i {
+            font-size: 1.5rem;
+            color: #ffc107;
+            margin-top: 3px;
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.95rem;
+            color: #666;
+            font-style: italic;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            body { padding: 15px; }
+            .card-header { padding: 25px; }
+            .card-body { padding: 25px; }
+            .styled-list { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="activity-card">
+        <div class="card-header">
+            <h1><i class="fas fa-graduation-cap"></i> Perfil de Tesis</h1>
+            <p>Guía de Actividad: Parte 1</p>
+        </div>
+
+        <div class="card-body">
+            <p>En este apartado, el maestrante deberá cargar la primera parte del desarrollo de su perfil de tesis, elaborada de forma individual y cuidando la coherencia interna entre todos los componentes.</p>
+
+            <div class="steps-container">
+                <div class="steps-title">
+                    <i class="fas fa-list-check"></i> Contenido Requerido (En orden):
+                </div>
+                <ul class="styled-list">
+                    <li><i class="fas fa-book-open"></i> Introducción y antecedentes</li>
+                    <li><i class="fas fa-exclamation-circle"></i> Situación problémica</li>
+                    <li><i class="fas fa-question-circle"></i> Formulación del problema científico</li>
+                    <li><i class="fas fa-check-double"></i> Justificación del problema</li>
+                    <li><i class="fas fa-lightbulb"></i> Aporte teórico</li>
+                    <li><i class="fas fa-tools"></i> Aporte práctico</li>
+                    <li><i class="fas fa-newspaper"></i> Actualidad y novedad</li>
+                    <li><i class="fas fa-users"></i> Pertinencia social</li>
+                    <li><i class="fas fa-microscope"></i> Objeto de estudio</li>
+                    <li><i class="fas fa-crosshairs"></i> Campo de acción</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <div>
+                    <strong>Base Metodológica:</strong> Cada uno de estos apartados debe ser redactado con base en lo trabajado en clases, tomando como referencia directa las explicaciones, ejemplos y criterios discutidos.
+                    <br><small>No se trata de un ejercicio aislado, sino de la aplicación concreta de lo abordado.</small>
+                </div>
+            </div>
+
+            <p>El desarrollo debe apoyarse de manera expresa en los textos de metodología proporcionados y presentaciones de clase. La redacción debe evidenciar comprensión del enfoque metodológico y no limitarse a definiciones generales o copiadas de otras fuentes.</p>
+
+            <div class="alert-box">
+                <i class="fas fa-link"></i>
+                <div>
+                    <strong>Criterio de Coherencia:</strong>
+                    La dinámica busca pensar la investigación como un todo articulado. Se valorará especialmente la coherencia entre la <strong>situación problémica</strong>, el <strong>problema científico</strong>, el <strong>objeto de estudio</strong> y el <strong>campo de acción</strong>, evitando contradicciones o formulaciones inconexas.
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <i class="fas fa-flag-checkered"></i>
+                <span>Este ejercicio constituye el primer paso formal hacia la consolidación del perfil de tesis, permitiendo identificar fortalezas y ajustes necesarios.</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
